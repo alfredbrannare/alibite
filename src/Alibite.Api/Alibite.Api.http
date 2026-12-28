@@ -1,6 +1,6 @@
-@Alibite.Api_HostAddress = http://localhost:5179
+POST http://localhost:5179/api/foods
+Content-Type: application/json
 
-GET {{Alibite.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+{
+  "name": "Jasmine rice, cooked"
+}
