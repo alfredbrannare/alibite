@@ -1,0 +1,12 @@
+food-log.md
+.env
+*.dump
+*.sql.gz
+.claude/settings.local.json
+CLAUDE.local.md
+bin/
+obj/
+node_modules/
+dist/
+.angular/
+.idea/
