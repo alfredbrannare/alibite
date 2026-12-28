@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Alibite.Api/Alibite.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Alibite.Api.Tests/Alibite.Api.Tests.csproj" />
+  </Folder>
+</Solution>
