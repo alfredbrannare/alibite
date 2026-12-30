@@ -8,9 +8,9 @@ namespace Alibite.Api.Foods.Controllers;
 public class FoodsController(FoodsService foodsService) : ControllerBase
 {
     [HttpPost]
-    public IActionResult Create(CreateFoodRequest request)
+    public async Task<IActionResult> Create(CreateFoodRequest request)
     {
-        var response = foodsService.Create(request);
+        var response = await foodsService.Create(request);
         return Created($"/api/foods/{response.Id}", response);
     }
 }

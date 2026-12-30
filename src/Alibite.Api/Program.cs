@@ -1,4 +1,6 @@
+using Alibite.Api.Data;
 using Alibite.Api.Foods.Services;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,6 +10,8 @@ builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 builder.Services.AddScoped<FoodsService>();
+builder.Services.AddDbContext<AlibiteDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("Alibite")));
 
 var app = builder.Build();
 
